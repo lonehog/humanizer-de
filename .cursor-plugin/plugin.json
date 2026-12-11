@@ -1,0 +1,12 @@
+{
+  "name": "humanizer-de",
+  "description": "Umschreiben KI-generierter deutscher Texte, damit sie natürlich und nach dem eigenen Stil klingen, ohne Aussagen zu verändern.",
+  "version": "1.0.0",
+  "author": {
+    "name": "lonehog"
+  },
+  "homepage": "https://github.com/lonehog/humanizer-de",
+  "repository": "https://github.com/lonehog/humanizer-de",
+  "license": "MIT",
+  "keywords": ["writing", "editing", "humanize", "prose", "style", "german", "deutsch"]
+}

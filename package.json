@@ -1,0 +1,11 @@
+{
+  "name": "humanizer-de",
+  "private": true,
+  "description": "Umschreiben KI-generierter deutscher Texte, damit sie natürlich und nach dem eigenen Stil klingen, ohne Aussagen zu verändern.",
+  "license": "MIT",
+  "repository": "github:lonehog/humanizer-de",
+  "keywords": ["pi-package", "german", "deutsch"],
+  "pi": {
+    "skills": ["./"]
+  }
+}

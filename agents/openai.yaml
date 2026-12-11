@@ -1,0 +1,4 @@
+interface:
+  display_name: "Humanizer DE"
+  short_description: "KI-generierte deutsche Texte natürlich und im eigenen Stil umschreiben"
+  default_prompt: "Verwende $humanizer-de, um diesen deutschen Text in meinem Stil umzuschreiben, ohne die Fakten zu verändern."
